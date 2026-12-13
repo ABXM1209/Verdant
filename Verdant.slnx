@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/server/">
+    <Project Path="server/api/api.csproj" />
+    <Project Path="server/application/application.csproj" />
+    <Project Path="server/domain/domain.csproj" />
+    <Project Path="server/infrastructure/infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/shared/">
+    <Project Path="shared/Verdant.Rules.Tests/Verdant.Rules.Tests.csproj" />
+    <Project Path="shared/Verdant.Rules/Verdant.Rules.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Verdant.Sim/Verdant.Sim.csproj" />
+  </Folder>
+</Solution>
